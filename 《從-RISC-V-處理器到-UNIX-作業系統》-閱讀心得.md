@@ -21,8 +21,14 @@
 ### 彈性較大
 預留了客製指令的擴充空間，可以根據不同需求做出相對應設計。
 
-
 ## RISC-V 處理器的架構
+* RISC-V處理器內含32個整數暫存器，若掛上浮點運算單元，則會再多出 32 個浮點暫存器。
+![image](https://user-images.githubusercontent.com/99935739/210938369-5df52b11-7767-491a-aee9-b147a0ab051b.png)
+* 尚有一個獨立的暫存器PC沒有被列入上表，想讀取指令時得用auipc。
+* 除基本暫存器外，RISC-V還定義一群控制暫存器CSR。
+* 尚有許多暫存器
+![image](https://user-images.githubusercontent.com/99935739/210941327-33925b60-ada5-47e8-a9c9-bcc25cc3a0e0.png)
+
 
 ## RISC-V 指令集
 
